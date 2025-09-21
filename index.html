@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parrafos Centrados</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+            font-family: Arial, sans-serif;
+            font-size: 24px;
+            text-align: center;
+        }
+        #texto {
+            max-width: 80%;
+        }
+    </style>
+</head>
+<body>
+    <div id="texto"></div>
+
+    <script>
+        // Aquí defines los párrafos que quieres mostrar
+        const parrafos = [
+            "Ojitos mentirosos, no me mires",
+            "Tu mirada tierna, me enloquece",
+            "Ese tu mirar se parece",
+            "Al radiante sol que amanece",
+            "Mienten, mienten tus ojitos",
+            "Mira, mira tan bonitos",
+            "Y mi corazón",
+            "Se hace pedacitos",
+            "Y mi corazón",
+            "Se hace pedacitos"
+
+        ];
+
+        let indice = 0;
+        const textoDiv = document.getElementById("texto");
+
+        function mostrarParrafo() {
+            textoDiv.textContent = parrafos[indice]; // Muestra el párrafo actual
+            indice = (indice + 1) % parrafos.length; // Avanza al siguiente, vuelve al inicio si termina
+        }
+
+        mostrarParrafo(); // Muestra el primer párrafo al cargar
+        setInterval(mostrarParrafo, 2500); // Cambia de párrafo cada 3 segundos
+    </script>
+</body>
+</html>
